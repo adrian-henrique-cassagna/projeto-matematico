@@ -1,0 +1,23 @@
+.divContainer{
+    display: flex;
+    justify-content: center;
+
+    gap: 50px;
+}
+
+.pendentes{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.concluidas{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+span{
+    background-color: rgb(58, 54, 54);
+    color: antiquewhite;
+}
